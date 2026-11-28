@@ -1,0 +1,1 @@
+{ "name": "orbits", "version": "1.0.0", "description": "N-body gravity simulator with velocity Verlet, conserved quantities and click to add planets.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8811" }, "license": "MIT" }
